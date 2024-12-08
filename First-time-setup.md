@@ -1,5 +1,3 @@
-## Hoe krijg je site draaiend
-
 **DISCLAIMER:** **Zorg dat je SSH toegang hebt naar GSR server** (contact GSR hiervoor als je hier werkt lol)
 **Dit is ook als je de site werkend wil laten krijgen met een gemigreerde versie van de mariadb server van de oude site, de nieuwe databanken zijn eigenlijk al mature en hebben veel nieuwe data erin, dus moet dit eigenlijk updaten, maar iets van documentatie is beter dan niets van documentatie**.
 
@@ -21,6 +19,7 @@ services:
       - MYSQL_ROOT_PASSWORD=pass
     image: 'mariadb:10.2'
   db:
+    container_name: website-postgres
     image: postgres
     restart: always
     environment:

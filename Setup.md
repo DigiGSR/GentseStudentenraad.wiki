@@ -39,9 +39,9 @@ POSTGRES_PASSWORD=pass
 # Prisma ORM
 DATABASE_URL="postgresql://root:pass@localhost:5432/mydb?schema=public"
 ```
-8) Change line 432 in migrate script to this (permissions are set up a bit differently on GSR server, but for local env this works just fine)
+7) Change line 432 in migrate script to this (permissions are set up a bit differently on GSR server, but for local env this works just fine)
 ![[Pasted image 20231002092804.png]]
-9) Run the following commands:
+8) Run the following commands:
 ```
 $ npm i
 $ npx prisma migrate dev
@@ -50,4 +50,4 @@ $ npm run migrate
 $ npm run dev
 ```
 
-10) verify db is populated correctly with `npx prisma studio`
+9) verify db is populated correctly with `npx prisma studio`

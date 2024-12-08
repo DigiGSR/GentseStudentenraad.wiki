@@ -31,6 +31,7 @@ services:
 sudo docker exec -i 80ee40b2896d sh -c 'exec mysql -uroot -p"$MYSQL_ROOT_PASSWORD"' < ~/all-databases.sql
 ```
 5) clone the GSR repo (current link: https://github.com/ceselder/GentseStudentenraad)
+
 6) use the following .env file
 ```
 # Docker Compose
@@ -40,7 +41,8 @@ POSTGRES_PASSWORD=pass
 DATABASE_URL="postgresql://root:pass@localhost:5432/mydb?schema=public"
 ```
 7) Change line 432 in migrate script to this (permissions are set up a bit differently on GSR server, but for local env this works just fine)
-![[Pasted image 20231002092804.png]]
+![image](https://github.com/user-attachments/assets/660ee48d-d0a6-4248-ab3d-e1ba69f38ee4)
+
 8) Run the following commands:
 ```
 $ npm i
